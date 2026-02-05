@@ -1,0 +1,229 @@
+
+.services-page {
+    padding: 0; 
+    background-color: #f9f9f9;
+}
+
+
+.services-header {
+    position: relative; 
+    width: 100%;
+    height: 250px;      
+    background-color: #FFFFFF;
+    direction: rtl;     
+}
+
+.sub-title {
+    position: absolute !important;
+    top: 50px !important;
+    right: 80px !important; 
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color:  #000000CC;
+    width: auto;
+    white-space: nowrap; 
+}
+
+.services-header h2 {
+    position: absolute !important;
+    top: 100px !important; 
+    right: 100px !important; 
+    font-family: 'Alexandria', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #000000;
+    width: 650px;      
+    text-align: right;
+    line-height: 1.4;
+    margin: 0;
+}
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 450px); 
+    gap: 25px; 
+    justify-content: center; 
+    margin-top: 1px; 
+    padding-bottom: 100px;
+}
+
+.service-box {
+    background: #DBF0F8;
+    height: 120px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+}
+
+.service-box.wide {
+    grid-column: span 2;
+    justify-content: center;
+}
+
+.service-box h3 {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 24px;
+    color: #040C2B;
+;
+    margin-right: 20px; 
+}
+
+.service-box:hover {
+    background-color: #040C2B;
+    transform: translateY(-5px);
+}
+
+.service-box:hover h3 {
+    color:#DBF0F8;
+;
+}
+
+.consult-header-top {
+    position: absolute;
+    top: 850px; 
+    right: 100px ; 
+    text-align: right;
+    width: auto;
+    direction: rtl;
+    z-index: 10;
+}
+
+.consult-header-top .sub-title {
+    position: absolute;
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #000000CC;
+    width: 100%;
+    margin: 0 ;
+    padding: 0;
+    
+}
+
+.consult-header-top .main-title-dark {
+    position: absolute;
+    top: 100px;
+    width: 800px;
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #040C2B; 
+    line-height: 1.2;
+    margin: 0;
+}
+
+.consultation-box {
+    position: absolute;
+    top: 950px; 
+    width: 100%;
+    height: 500px; 
+    background-color: #148892;
+    z-index: 1;
+}
+.consultation-section {
+    background-color: #148892;
+    padding: 80px 0;
+    width: 100%;
+    direction: rtl;
+    margin-top: 150px; 
+}
+
+.consultation-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.consult-card {
+    flex: 1;
+    text-align: right;
+    color: white;
+    padding: 20px;
+}
+
+.card-num {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 5px;
+    color: #DBF0F8;
+;
+}
+
+.card-line {
+    width: 100%;
+    height: 2px;
+    background-color: #DBF0F8;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.consult-card h3 {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #DBF0F8;
+;
+}
+
+.consult-card p {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    min-height: 80px; 
+    color: #DBF0F8;
+;
+}
+
+.order-btn {
+    background-color: #040C2B;
+    color: #DBF0F8;
+    border: none;
+    padding: 10px 25px;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+.newsletter-section {
+    position: absolute;
+    width: 100%;
+    height: 526px;
+    top: 1800px;
+    left: 0;
+    right: 0;
+    background: #DBF0F8; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.main-footer {
+    position: absolute;
+
+    width: 100%;
+    height: 750px;
+    top: 2300px;
+    left: 0;
+    right: 0;
+    background: #148892; 
+    color: #FFFFFF;
+    direction: rtl;
+    padding-top: 100px;
+}
